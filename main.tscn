@@ -1,0 +1,60 @@
+[gd_scene format=3 uid="uid://bj3qesc7j7eat"]
+
+[ext_resource type="Script" uid="uid://dioeoko4jgci3" path="res://Atividade 12/main.gd" id="1_ev561"]
+
+[node name="Main" type="Control" unique_id=1033479271]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_ev561")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1531121444]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="HBoxContainer" type="HBoxContainer" parent="VBoxContainer" unique_id=1552757540]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="VBoxContainer/HBoxContainer" unique_id=1436128059]
+custom_minimum_size = Vector2(40, 0)
+layout_mode = 2
+text = "ID:"
+
+[node name="InputID" type="LineEdit" parent="VBoxContainer/HBoxContainer" unique_id=2072350390]
+custom_minimum_size = Vector2(250, 0)
+layout_mode = 2
+placeholder_text = "Digite o ID do personagem"
+
+[node name="BtnBuscar" type="Button" parent="VBoxContainer/HBoxContainer" unique_id=776072510]
+custom_minimum_size = Vector2(40, 0)
+layout_mode = 2
+text = "Buscar"
+
+[node name="LabelID" type="Label" parent="VBoxContainer" unique_id=855381852]
+layout_mode = 2
+text = "ID do Personagem:"
+
+[node name="LabelNome" type="Label" parent="VBoxContainer" unique_id=202451406]
+layout_mode = 2
+text = "Nome:"
+
+[node name="LabelPai" type="Label" parent="VBoxContainer" unique_id=2138442497]
+layout_mode = 2
+text = "Pai:"
+
+[node name="LabelMae" type="Label" parent="VBoxContainer" unique_id=472003745]
+layout_mode = 2
+text = "Mãe:"
+
+[node name="Label" type="Label" parent="VBoxContainer" unique_id=9900899]
+layout_mode = 2
+text = "Jutsus:"
+
+[node name="ScrollContainer" type="ScrollContainer" parent="VBoxContainer" unique_id=2030475618]
+custom_minimum_size = Vector2(0, 250)
+layout_mode = 2
+
+[node name="VBoxJutsus" type="VBoxContainer" parent="VBoxContainer/ScrollContainer" unique_id=1743492536]
+layout_mode = 2
+
+[node name="HTTPRequest" type="HTTPRequest" parent="." unique_id=2134341457]
